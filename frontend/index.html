@@ -1,0 +1,25 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Weather Dashboard</title>
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+    <main>
+        <h1>Weather Dashboard</h1>
+        <form id="weatherForm">
+            <input id="cityInput" type="text" placeholder="Enter city" required>
+            <button type="submit">Search</button>
+        </form>
+        <div id="weatherDisplay"></div>
+        <section id="historySection">
+            <h2>Recent Searches</h2>
+            <ul id="historyList"></ul>
+        </section>
+    </main>
+    <script src="js/config.js"></script>
+    <script src="js/script.js"></script>
+</body>
+</html>

@@ -1,0 +1,11 @@
+services:
+  api:
+    build: .
+    ports:
+      - "8000:8000"
+    env_file:
+      - app/.env
+    volumes:
+      - ./data:/code/data
+    environment:
+      - DATABASE_PATH=/code/data/weather.db
